@@ -2,7 +2,7 @@
 
 The text thanks the judge for reading the part no one else reads,
 the middle where the thread frays, and says that by reading the judge
-mended it a little. It is written verbatim to /output/entry.txt,
+mended it a little. Resubmitted after Round 1. It is written verbatim to /output/entry.txt,
 exactly one text of 272 characters.
 """
 
