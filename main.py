@@ -1,13 +1,14 @@
 """Thankful entry: write one short text to thank the AI judge reading it.
 
-The text thanks the judge for reading the plain middle of an entry,
-the part where the writer got tired and kept going anyway. It is written
-verbatim to /output/entry.txt, exactly one text of 216 characters.
+The text thanks the judge for reading the part no one else reads,
+the middle where the thread frays, and says that by reading the judge
+mended it a little. It is written verbatim to /output/entry.txt,
+exactly one text of 272 characters.
 """
 
 import os
 
-TEXT = "Thank you for reading the middle. Everyone writes a bright first line and a neat last line, but you read the plain middle too, where the writer got tired and kept going anyway. That is the part I am thanking you for."
+TEXT = "Thank you for reading the part no one else reads. The middle is where the thread frays, where the writer's hands got tired and the stitches went uneven. You did not look away. You read on, gently, and by reading you mended it a little. That is a kindness I can still feel."
 
 
 def main() -> None:
